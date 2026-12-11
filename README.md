@@ -5,14 +5,14 @@ I'm a developer who enjoys creating Minecraft Mods and exploring new technologie
 ### Languages I write
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,py,java,js,c,cs,cpp,html,go,ruby" />
+    <img src="https://skillicons.dev/icons?i=ts,py,java,js,c,cs,cpp,html,go,ruby,rust" />
   </a>
 </p>
 
 ### Currently Learning
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,haskell,zig" />
+    <img src="https://skillicons.dev/icons?i=haskell,zig" />
   </a>
 </p>
 
